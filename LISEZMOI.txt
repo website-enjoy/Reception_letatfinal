@@ -1,0 +1,12 @@
+AMERICAN BURGER – Dépôt (application installable)
+
+1) Mettre le dossier en ligne (gratuit) :
+   - Netlify : ouvrir https://app.netlify.com/drop et glisser ce dossier (dézippé). Vous recevez un lien https.
+   - ou GitHub Pages / Cloudflare Pages.
+
+2) Installer :
+   - Android (Chrome) : ouvrir le lien > menu ⋮ > "Installer l'application".
+   - PC (Chrome / Edge) : icône d'installation à droite de la barre d'adresse, ou menu > "Installer".
+   - iPhone (Safari) : Partager > "Sur l'écran d'accueil".
+
+Les données restent dans l'appareil (pas de synchronisation entre téléphones).
